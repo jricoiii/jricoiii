@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="150mm" viewBox="0 0 300 150">
+<!-- Cut inner opening before exterior frame; cut backing separately. -->
+  <path d="M 49.834315,14.244661 L 100.165685,14.244661 L 135.755339,49.834315 L 135.755339,100.165685 L 100.165685,135.755339 L 49.834315,135.755339 L 14.244661,100.165685 L 14.244661,49.834315 Z" fill="none" stroke="#000000" stroke-width="0.1" stroke-linejoin="round"/>
+  <path d="M 46.686292,6.644661 L 103.313708,6.644661 L 143.355339,46.686292 L 143.355339,103.313708 L 103.313708,143.355339 L 46.686292,143.355339 L 6.644661,103.313708 L 6.644661,46.686292 Z" fill="none" stroke="#000000" stroke-width="0.1" stroke-linejoin="round"/>
+  <path d="M 196.686292,6.644661 L 253.313708,6.644661 L 293.355339,46.686292 L 293.355339,103.313708 L 253.313708,143.355339 L 196.686292,143.355339 L 156.644661,103.313708 L 156.644661,46.686292 Z" fill="none" stroke="#000000" stroke-width="0.1" stroke-linejoin="round"/>
+</svg>

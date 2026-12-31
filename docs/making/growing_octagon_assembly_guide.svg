@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="232mm" viewBox="0 0 300 232">
+<rect width="300" height="232" fill="#F9F7F1"/>
+<text x="12" y="14" font-family="Arial,Helvetica,sans-serif" font-size="8" fill="#203E32" font-weight="bold" text-anchor="start">GROWING OCTAGON</text>
+<text x="12" y="21" font-family="Arial,Helvetica,sans-serif" font-size="3.5" fill="#28332D" font-weight="normal" text-anchor="start">An original eight-piece dissection • four pairs • two verified silhouettes</text>
+<line x1="12" y1="25" x2="288" y2="25" stroke="#B5B8A7" stroke-width=".5"/>
+<text x="20" y="34" font-family="Arial,Helvetica,sans-serif" font-size="4.3" fill="#203E32" font-weight="bold" text-anchor="start">01  Regular octagon</text>
+<text x="166" y="34" font-family="Arial,Helvetica,sans-serif" font-size="4.3" fill="#203E32" font-weight="bold" text-anchor="start">02  The canopy</text>
+<path d="M 51.870058,40.000000 L 89.870058,40.000000 L 89.870058,66.870058 L 25.000000,66.870058 Z" fill="#C27B49" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="63.567662998162916" y="55.60478937385181" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">A</text>
+<path d="M 51.870058,104.870058 L 116.740115,104.870058 L 89.870058,131.740115 L 51.870058,131.740115 Z" fill="#C27B49" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="78.17245237201472" y="118.13532599632582" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">B</text>
+<path d="M 89.870058,66.870058 L 116.740115,66.870058 L 116.740115,104.870058 L 89.870058,104.870058 Z" fill="#639685" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="103.30508652763324" y="86.87005768508881" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">C</text>
+<path d="M 25.000000,66.870058 L 51.870058,66.870058 L 51.870058,104.870058 L 25.000000,104.870058 Z" fill="#639685" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="38.4350288425444" y="86.87005768508881" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">D</text>
+<path d="M 89.870058,40.000000 L 116.740115,66.870058 L 89.870058,66.870058 Z" fill="#D8B550" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="98.8267435801184" y="58.913371790059195" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">E</text>
+<path d="M 25.000000,104.870058 L 51.870058,104.870058 L 51.870058,131.740115 Z" fill="#D8B550" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="42.9133717900592" y="114.82674358011836" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">F</text>
+<path d="M 51.870058,66.870058 L 89.870058,66.870058 L 89.870058,104.870058 Z" fill="#779CC2" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="77.20339101842211" y="80.53672435175544" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">G</text>
+<path d="M 51.870058,66.870058 L 89.870058,104.870058 L 51.870058,104.870058 Z" fill="#779CC2" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="64.53672435175547" y="93.20339101842212" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">H</text>
+<path d="M 164.000000,78.000000 L 228.870058,78.000000 L 202.000000,104.870058 L 164.000000,104.870058 Z" fill="#C27B49" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="190.30239468692582" y="91.26526831123695" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">B</text>
+<path d="M 228.870058,78.000000 L 266.870058,78.000000 L 266.870058,104.870058 L 202.000000,104.870058 Z" fill="#C27B49" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="240.56766299816292" y="93.60478937385183" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">A</text>
+<path d="M 164.000000,104.870058 L 164.000000,131.740115 L 202.000000,131.740115 L 202.000000,104.870058 Z" fill="#639685" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="182.9999999999998" y="119.30508652763312" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">C</text>
+<path d="M 202.000000,104.870058 L 202.000000,131.740115 L 240.000000,131.740115 L 240.000000,104.870058 Z" fill="#639685" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="221.0000000000002" y="119.30508652763329" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">D</text>
+<path d="M 240.000000,104.870058 L 266.870058,131.740115 L 240.000000,131.740115 Z" fill="#D8B550" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="248.9566858950295" y="123.78342947514795" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">E</text>
+<path d="M 240.000000,104.870058 L 266.870058,104.870058 L 266.870058,131.740115 Z" fill="#D8B550" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="257.9133717900591" y="114.82674358011829" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">F</text>
+<path d="M 196.435029,40.000000 L 234.435029,40.000000 L 234.435029,78.000000 Z" fill="#779CC2" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="221.76836217587777" y="53.666666666666664" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">G</text>
+<path d="M 196.435029,40.000000 L 234.435029,78.000000 L 196.435029,78.000000 Z" fill="#779CC2" stroke="#28332D" stroke-width=".45" stroke-linejoin="round"/>
+<text x="209.10169550921103" y="66.33333333333333" font-family="Arial,Helvetica,sans-serif" font-size="3.3" fill="#ffffff" font-weight="bold" text-anchor="middle">H</text>
+<text x="25" y="139" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">120.71 mm across flats  •  50 mm edges</text>
+<text x="164" y="139" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">135.36 mm wide  •  120.71 mm tall</text>
+<line x1="12" y1="144" x2="288" y2="144" stroke="#B5B8A7" stroke-width=".5"/>
+<text x="20" y="153" font-family="Arial,Helvetica,sans-serif" font-size="4.3" fill="#203E32" font-weight="bold" text-anchor="start">Challenge silhouettes</text>
+<path d="M 39.677670,159.000000 L 64.677670,159.000000 L 82.355339,176.677670 L 82.355339,201.677670 L 64.677670,219.355339 L 39.677670,219.355339 L 22.000000,201.677670 L 22.000000,176.677670 Z" fill="#F8F5EE" stroke="#21382E" stroke-width=".7" stroke-linejoin="round"/>
+<path d="M 116.338835,159.000000 L 141.338835,159.000000 L 141.338835,184.000000 L 162.677670,184.000000 L 162.677670,219.355339 L 95.000000,219.355339 L 95.000000,184.000000 L 116.338835,184.000000 Z" fill="#F8F5EE" stroke="#21382E" stroke-width=".7" stroke-linejoin="round"/>
+<text x="52" y="226" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="middle">Octagon</text>
+<text x="129" y="226" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="middle">Canopy</text>
+<text x="184" y="153" font-family="Arial,Helvetica,sans-serif" font-size="4.3" fill="#203E32" font-weight="bold" text-anchor="start">The piece family</text>
+<rect x="184" y="163" width="7" height="5.5" rx=".8" fill="#C27B49" stroke="#21382E" stroke-width=".25"/>
+<text x="194" y="167" font-family="Arial,Helvetica,sans-serif" font-size="3.2" fill="#28332D" font-weight="bold" text-anchor="start">A, B</text>
+<text x="214" y="167" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">two trapezoids</text>
+<rect x="184" y="175" width="7" height="5.5" rx=".8" fill="#639685" stroke="#21382E" stroke-width=".25"/>
+<text x="194" y="179" font-family="Arial,Helvetica,sans-serif" font-size="3.2" fill="#28332D" font-weight="bold" text-anchor="start">C, D</text>
+<text x="214" y="179" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">two rectangles</text>
+<rect x="184" y="187" width="7" height="5.5" rx=".8" fill="#D8B550" stroke="#21382E" stroke-width=".25"/>
+<text x="194" y="191" font-family="Arial,Helvetica,sans-serif" font-size="3.2" fill="#28332D" font-weight="bold" text-anchor="start">E, F</text>
+<text x="214" y="191" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">two small right triangles</text>
+<rect x="184" y="199" width="7" height="5.5" rx=".8" fill="#779CC2" stroke="#21382E" stroke-width=".25"/>
+<text x="194" y="203" font-family="Arial,Helvetica,sans-serif" font-size="3.2" fill="#28332D" font-weight="bold" text-anchor="start">G, H</text>
+<text x="214" y="203" font-family="Arial,Helvetica,sans-serif" font-size="3" fill="#28332D" font-weight="normal" text-anchor="start">two large right triangles</text>
+<text x="184" y="220" font-family="Arial,Helvetica,sans-serif" font-size="3.2" fill="#7C4537" font-weight="bold" text-anchor="start">Guide only — do not laser cut.</text>
+</svg>

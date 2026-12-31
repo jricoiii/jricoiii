@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285mm" height="185mm" viewBox="0 0 285 185">
+<rect width="285" height="185" fill="#f7f5ee"/>
+<text x="10" y="15" font-family="Arial,sans-serif" font-weight="bold" font-size="8" fill="#25382d">GROWTH BLOCKS</text>
+<text x="10" y="23" font-family="Arial,sans-serif" font-weight="normal" font-size="4" fill="#25382d">Original 30 mm triangular-grid extensions · four forms for open play</text>
+<path d="M 15.000000,36.000000 L 40.500000,36.000000 L 66.000000,36.000000 L 91.500000,36.000000 L 78.750000,58.083648 L 53.250000,58.083648 L 27.750000,58.083648 Z" fill="#cf9758" stroke="none"/>
+<path d="M 15.000000,36.000000 L 40.500000,36.000000 L 27.750000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 40.500000,36.000000 L 53.250000,58.083648 L 27.750000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 40.500000,36.000000 L 66.000000,36.000000 L 53.250000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 66.000000,36.000000 L 78.750000,58.083648 L 53.250000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 66.000000,36.000000 L 91.500000,36.000000 L 78.750000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 15.000000,36.000000 L 40.500000,36.000000 L 66.000000,36.000000 L 91.500000,36.000000 L 78.750000,58.083648 L 53.250000,58.083648 L 27.750000,58.083648 Z" fill="none" stroke="#25382d" stroke-width=".45"/>
+<text x="15" y="66.08364779650319" font-family="Arial,sans-serif" font-weight="bold" font-size="4.4" fill="#25382d">Ribbon · 5 unit triangles</text>
+<path d="M 151.000000,58.083648 L 176.500000,58.083648 L 189.250000,36.000000 L 202.000000,58.083648 L 227.500000,58.083648 L 214.750000,80.167296 L 189.250000,80.167296 L 163.750000,80.167296 Z" fill="#558d75" stroke="none"/>
+<path d="M 176.500000,58.083648 L 202.000000,58.083648 L 189.250000,80.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 202.000000,58.083648 L 214.750000,80.167296 L 189.250000,80.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 176.500000,58.083648 L 189.250000,80.167296 L 163.750000,80.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 189.250000,36.000000 L 202.000000,58.083648 L 176.500000,58.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 202.000000,58.083648 L 227.500000,58.083648 L 214.750000,80.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 151.000000,58.083648 L 176.500000,58.083648 L 163.750000,80.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 151.000000,58.083648 L 176.500000,58.083648 L 189.250000,36.000000 L 202.000000,58.083648 L 227.500000,58.083648 L 214.750000,80.167296 L 189.250000,80.167296 L 163.750000,80.167296 Z" fill="none" stroke="#25382d" stroke-width=".45"/>
+<text x="151" y="88.16729559300637" font-family="Arial,sans-serif" font-weight="bold" font-size="4.4" fill="#25382d">Sprout · 6 unit triangles</text>
+<path d="M 15.000000,128.083648 L 27.750000,106.000000 L 53.250000,106.000000 L 66.000000,128.083648 L 78.750000,150.167296 L 53.250000,150.167296 L 27.750000,150.167296 Z" fill="#8a6d9d" stroke="none"/>
+<path d="M 27.750000,106.000000 L 40.500000,128.083648 L 15.000000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 15.000000,128.083648 L 40.500000,128.083648 L 27.750000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 40.500000,128.083648 L 53.250000,150.167296 L 27.750000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 27.750000,106.000000 L 53.250000,106.000000 L 40.500000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 53.250000,106.000000 L 66.000000,128.083648 L 40.500000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 40.500000,128.083648 L 66.000000,128.083648 L 53.250000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 66.000000,128.083648 L 78.750000,150.167296 L 53.250000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 15.000000,128.083648 L 27.750000,106.000000 L 53.250000,106.000000 L 66.000000,128.083648 L 78.750000,150.167296 L 53.250000,150.167296 L 27.750000,150.167296 Z" fill="none" stroke="#25382d" stroke-width=".45"/>
+<text x="15" y="158.16729559300637" font-family="Arial,sans-serif" font-weight="bold" font-size="4.4" fill="#25382d">Furrow · 7 unit triangles</text>
+<path d="M 151.000000,106.000000 L 176.500000,106.000000 L 202.000000,106.000000 L 227.500000,106.000000 L 214.750000,128.083648 L 202.000000,150.167296 L 176.500000,150.167296 L 163.750000,128.083648 Z" fill="#5187a3" stroke="none"/>
+<path d="M 151.000000,106.000000 L 176.500000,106.000000 L 163.750000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 176.500000,106.000000 L 189.250000,128.083648 L 163.750000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 176.500000,106.000000 L 202.000000,106.000000 L 189.250000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 202.000000,106.000000 L 214.750000,128.083648 L 189.250000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 202.000000,106.000000 L 227.500000,106.000000 L 214.750000,128.083648 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 163.750000,128.083648 L 189.250000,128.083648 L 176.500000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 189.250000,128.083648 L 202.000000,150.167296 L 176.500000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 189.250000,128.083648 L 214.750000,128.083648 L 202.000000,150.167296 Z" stroke="#ffffff" stroke-opacity=".55" stroke-width=".55" fill="none"/>
+<path d="M 151.000000,106.000000 L 176.500000,106.000000 L 202.000000,106.000000 L 227.500000,106.000000 L 214.750000,128.083648 L 202.000000,150.167296 L 176.500000,150.167296 L 163.750000,128.083648 Z" fill="none" stroke="#25382d" stroke-width=".45"/>
+<text x="151" y="158.16729559300637" font-family="Arial,sans-serif" font-weight="bold" font-size="4.4" fill="#25382d">Crown · 8 unit triangles</text>
+<text x="10" y="177" font-family="Arial,sans-serif" font-weight="normal" font-size="3.7" fill="#25382d">Scale: one unit triangle edge = 30 mm. Diagram only; not a cut file.</text>
+</svg>
